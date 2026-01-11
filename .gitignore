@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Database
+server/interviews.db
+server/interviews.db-journal
+
+# Google tokens
+server/tokens.json
+
+# Environment variables
+server/.env
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+client/build/
+client/.pnp
+client/.pnp.js
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+coverage/
+.nyc_output/
